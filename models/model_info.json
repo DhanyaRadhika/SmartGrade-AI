@@ -1,0 +1,13 @@
+{
+    "model_name": "Random Forest Regressor",
+    "dataset": "UCI Student Performance - Mathematics",
+    "records": 395,
+    "features": 32,
+    "target": "G3",
+    "test_mae": 1.201,
+    "test_rmse": 2.015,
+    "test_r2": 0.802,
+    "cv_mean_mae": 0.921,
+    "cv_mean_rmse": 1.423,
+    "cv_mean_r2": 0.901
+}
