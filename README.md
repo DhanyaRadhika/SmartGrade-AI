@@ -6,6 +6,10 @@ SmartGrade AI is a machine learning-based web application designed to estimate s
 
 The application provides GPA estimation, student habit-based insights, and a practical action plan through an interactive Streamlit interface.
 
+## 🚀 Live Demo
+
+**Try SmartGrade AI here:** [Launch SmartGrade AI](https://smartgrade-ai-cms3f9ujaetstbuaa9madd.streamlit.app/)
+
 ## ✨ Features
 
 - AI-based GPA estimation
